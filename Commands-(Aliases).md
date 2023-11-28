@@ -96,7 +96,7 @@
 + publicip
   + Returns the computer's public IP address.
 
-### System Repair Commands
+## System Repair Commands
 + scanquick {y/N}
   + Make some quick scans and repairs any missing or corrupt Windows System Files.
 + scanfull {y/N}
@@ -118,7 +118,7 @@
 + scheduler
   + Shows the Task Scheduler.
 
-### Misc. Commands
+## Misc. Commands
 + weather [Location]
   + Shows the current weather in the specified location.
 > [!TIP]
